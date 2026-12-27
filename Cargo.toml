@@ -28,7 +28,7 @@ thiserror = "2.0.18"
 async-trait = "0.1.89"
 pretty_env_logger = "0.5.0"
 lazy-regex = "3.6.0"
-rpassword = { version = "7", optional = true }
+rpassword = { version = "8", optional = true }
 
 [dependencies.chromiumoxide]
 version = "0.9.0"
